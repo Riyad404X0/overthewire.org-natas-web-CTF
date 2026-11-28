@@ -15,7 +15,10 @@ and when we got to this endpoint aka path of our url we get Disallow: /s3cr3t/ t
 <img width="1599" height="820" alt="4" src="https://github.com/user-attachments/assets/0e72e8c2-5d06-4b1f-ad4b-a758ef4a96f4" />
 and will breaks the rule and find what is there
 <img width="1599" height="820" alt="5" src="https://github.com/user-attachments/assets/aa56a01a-7227-4893-af4c-372fdc27e851" />
-we get users.txt 
+we get users.txt and the password to open next ctf is there
+<img width="1599" height="775" alt="6" src="https://github.com/user-attachments/assets/45ce85a5-3297-42e9-a26f-fae993a3aaff" />
+get flag!
+
 
 
 
