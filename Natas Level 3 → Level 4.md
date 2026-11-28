@@ -15,6 +15,7 @@ Referer is Reference header in requests to create an HTTP address for the page (
 and change from http://natas4.natas.labs.overthewire.org/ to http://natas5.natas.labs.overthewire.org/ to get flag 
 and send request 
 <img width="1599" height="863" alt="4" src="https://github.com/user-attachments/assets/ccfde9d2-5d71-421d-b74f-de1baf619245" />
+get flag!
 
 
 
