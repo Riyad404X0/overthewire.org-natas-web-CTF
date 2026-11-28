@@ -10,7 +10,8 @@ when we open this webpage they said Access disallowed. You are visiting from "ht
 <img width="1599" height="775" alt="1" src="https://github.com/user-attachments/assets/3aaa7b2f-4f1e-4ace-b7f2-1911b74dec8d" />
 open burp suite and goes to our http request and send it to repeater 
 <img width="1599" height="863" alt="2" src="https://github.com/user-attachments/assets/c1fe9532-9cef-4d6f-acc3-7ee6209ad3d2" />
-
+and we need to change Referer 
+Referer is Reference header in requests to create an HTTP address for the page (URL) from which the request came, whether from the current tab or from new sections opened via the link
 
 
 
