@@ -12,3 +12,4 @@ open burp suite and goes to our http request and send it to repeater
 <img width="1599" height="863" alt="2" src="https://github.com/user-attachments/assets/c1fe9532-9cef-4d6f-acc3-7ee6209ad3d2" />
 
 
+
