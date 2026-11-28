@@ -16,6 +16,7 @@ and change from http://natas4.natas.labs.overthewire.org/ to http://natas5.natas
 and send request 
 <img width="1599" height="863" alt="4" src="https://github.com/user-attachments/assets/ccfde9d2-5d71-421d-b74f-de1baf619245" />
 The password for natas5 is e4z2Noy3oqwPJUWzJH0dseN67Cn1sy2M
+
 get flag!
 
 
