@@ -19,6 +19,7 @@ open burpsuite and we need to change our query string to /etc/natas_webpass/nata
 <img width="1599" height="861" alt="3" src="https://github.com/user-attachments/assets/09cd9d8e-6989-4a5f-9e0b-d7334630b4a2" />
 and send our page to repeater and change query string
 <img width="1599" height="861" alt="4" src="https://github.com/user-attachments/assets/a0180fd8-f12a-4a06-88d8-b33afe21d81e" />
+ugXL95KQmUAJJj6bMezOlBNDyI9Imwkc
 get flag!
 
 
