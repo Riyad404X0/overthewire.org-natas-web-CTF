@@ -46,6 +46,13 @@ but we need to decode it
 
     b3ViV1lmMmtCcQ==  -->  oubWYf2kBq
 
+and the secret is oubWYf2kBq
+
+<img width="1599" height="777" alt="3" src="https://github.com/user-attachments/assets/a37d3216-a238-4592-b25f-32733fe16493" />
+UdxmI27dTaXmnd1rxKQTfws6jihTdcQ9
+
+get flag!
+
 
 
 
