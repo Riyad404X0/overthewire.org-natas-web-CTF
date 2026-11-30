@@ -38,5 +38,6 @@ cat is linux command for read file like txt file and
 is file path for natas10 file
 <img width="1599" height="732" alt="3" src="https://github.com/user-attachments/assets/0684988d-a773-413b-ac5a-cd3292271c29" />
 EgjlkzB6E8LJyf2Obt4q7q4ewt5ZWSNv
+
 get flag!
 
