@@ -1,7 +1,7 @@
 # overthewire.org-natas-web-CTF
 # CTF Name : overthewire.org | natas
 # Category : web exploitation
-# Challenge Name : Natas Level 7 → Level 8
+# Challenge Name : Natas Level 8 → Level 9
 # Description
 Username: natas9
 URL:      http://natas9.natas.labs.overthewire.org
