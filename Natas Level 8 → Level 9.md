@@ -22,3 +22,8 @@ and we see button for View sourcecode let's take look and we see this php code
           passthru("grep -i $key dictionary.txt");
           }
           ?>
+and we see grep is os Commend for linux and when take look passthru function is system command function 
+and this is likely os command injection vulnerability
+
+# OS command injection vulnerability
+is a security flaw that lets an attacker run arbitrary operating system commands on a host server through a vulnerable application
