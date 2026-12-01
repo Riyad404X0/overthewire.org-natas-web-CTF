@@ -1,4 +1,4 @@
-<img width="1599" height="781" alt="1" src="https://github.com/user-attachments/assets/3f825fd6-1069-45d8-bafb-d75c412c272b" /># overthewire.org-natas-web-CTF
+# overthewire.org-natas-web-CTF
 # CTF Name : overthewire.org | natas
 # Category : web exploitation
 # Challenge Name : Natas Level 10 → Level 11
